@@ -31,7 +31,7 @@
 Требуется Python 3.9 или новее.
 
 ```bash
-git clone <URL_ВАШЕГО_РЕПОЗИТОРИЯ>
+git clone <https://github.com/golichnicov/optimization-lab4>
 cd optimization_lab4
 python -m venv venv
 ```
